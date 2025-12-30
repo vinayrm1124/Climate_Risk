@@ -1,0 +1,4 @@
+countyfp,county_name,heat_index,flood_index
+201,Harris,0.85,0.90
+157,Fort Bend,0.75,0.70
+339,Montgomery,0.70,0.55
